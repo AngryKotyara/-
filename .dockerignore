@@ -1,0 +1,10 @@
+.git
+.openai
+.env
+.env.*
+node_modules
+dist
+backend/var
+research
+*.zip
+*.tar.gz

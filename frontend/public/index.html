@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1419">
+  <meta name="description" content="Строительные патенты на русском. Изучайте инженерные решения по элементам дома, находите чертежи и исходные публикации.">
+  <title>Строительный радар · Атлас строительных патентов</title>
+  <link rel="icon" href="assets/radar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/atlas/front.webp" as="image">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a href="#catalog" class="skip-link">К каталогу патентов</a>
+  <header class="site-head shell">
+    <a href="#" class="brand" aria-label="Строительный радар, главная">
+      <img src="assets/radar.svg" alt="" width="42" height="42">
+      <span>Строительный<strong>Радар</strong></span>
+    </a>
+    <nav aria-label="Навигация по сайту">
+      <a href="#atlas">Атлас дома</a>
+      <a href="#catalog" data-clear-section>Каталог</a>
+      <button type="button" data-sources>Источники</button>
+    </nav>
+    <button class="button secondary" type="button" data-update>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-13.5-5.8L4 8m0-4v4h4m-4 5a8 8 0 0 0 13.5 5.8L20 16m0 4v-4h-4"/></svg>
+      <span>Обновить через чат</span>
+    </button>
+  </header>
+
+  <main class="shell">
+    <section id="atlas" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> Атлас технологий</p>
+        <h1 id="hero-title">Строительные<br>патенты <em>в деталях</em></h1>
+        <p class="hero-intro">От фундамента до кровли. Выберите элемент дома и изучите мировые инженерные решения на русском.</p>
+        <a class="button primary" href="#catalog" data-clear-section>Открыть каталог</a>
+        <dl id="catalog-stats" class="hero-stats" aria-label="Объём подборки"></dl>
+      </div>
+
+      <div class="atlas">
+        <div class="atlas-head">
+          <span>Архитектурная модель</span>
+          <span class="atlas-swatch">Кликабельные метки</span>
+        </div>
+        <div id="scene" class="scene">
+          <img id="house-poster" src="assets/atlas/front.webp" alt="Детализированная модель двухэтажного дома с цинковой кровлей, фасадом из камня и дерева, остеклением и балконом" width="1440" height="1080" fetchpriority="high">
+          <div id="house-canvas" hidden></div>
+          <div id="house-pins" aria-label="Элементы дома"></div>
+        </div>
+        <div class="atlas-controls">
+          <div class="segment" role="group" aria-label="Ракурс дома">
+            <button type="button" data-view="front" aria-pressed="true">Спереди</button>
+            <button type="button" data-view="side" aria-pressed="false">Сбоку</button>
+            <button type="button" data-view="orbit" aria-pressed="false">3D</button>
+          </div>
+          <button type="button" class="text-button" id="reset-view" hidden>Сбросить ракурс</button>
+        </div>
+        <p id="atlas-status" class="atlas-status" role="status"></p>
+      </div>
+    </section>
+
+    <section aria-label="Разделы по элементам здания" class="zone-section">
+      <div id="categories" class="categories"></div>
+    </section>
+
+    <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker"><span></span> Библиотека решений</p>
+          <h2 id="catalog-title">Каталог патентов</h2>
+        </div>
+        <span id="updated" class="muted"></span>
+      </div>
+      <form id="filters" class="toolbar" role="search">
+        <label class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="query" type="search" placeholder="Номер, название, материал или МПК" aria-label="Поиск по каталогу">
+        </label>
+        <label class="select-field">
+          <select id="jurisdiction" aria-label="Юрисдикция"><option value="">Все юрисдикции</option></select>
+        </label>
+        <label class="select-field">
+          <select id="document-type" aria-label="Тип документа"><option value="">Все типы документов</option></select>
+        </label>
+        <button class="button secondary saved-button" type="button" id="show-saved" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>Избранное
+        </button>
+      </form>
+      <div class="result-line">
+        <span id="count" role="status" aria-live="polite">Загрузка подборки…</span>
+        <button class="text-button" type="button" id="clear-filters" hidden>Сбросить фильтры</button>
+      </div>
+      <div id="cards" class="cards"></div>
+      <noscript><p>Включите JavaScript, чтобы искать по каталогу и открывать карточки.</p></noscript>
+    </section>
+
+    <section class="updates" aria-labelledby="updates-title">
+      <div>
+        <p class="kicker"><span></span> Пополнение каталога</p>
+        <h2 id="updates-title">Нужны патенты по своей теме?</h2>
+        <p>Запросите поиск в чате. В новых карточках будут русское описание, иллюстрация при наличии и ссылка на исходную публикацию.</p>
+      </div>
+      <button type="button" class="button secondary" data-update>Подготовить запрос</button>
+    </section>
+  </main>
+
+  <footer class="site-foot shell">
+    <span>© 2026 Строительный радар</span>
+    <button type="button" class="text-button" data-sources>Источники и охват</button>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="dialog-title">
+    <div class="modal-bar"><button type="button" class="icon-button" id="close-modal" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button></div>
+    <div id="detail"></div>
+  </dialog>
+</body>
+</html>

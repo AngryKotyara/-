@@ -1,0 +1,43 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { openCatalog, readCatalog, seedPath } from '../src/catalog.mjs';
+import { createApp } from '../src/server.mjs';
+
+test('HTTP API, CORS, запрет записи и изоляция серверных файлов', async t => {
+  const seed = readCatalog(seedPath);
+  const total = seed.documents.length;
+  const roofCount = seed.documents.filter(x => x.category === 'roof').length;
+  const dir = mkdtempSync(join(tmpdir(), 'radar-http-'));
+  const db = openCatalog(':memory:');
+  writeFileSync(join(dir, 'index.html'), '<h1>Радар</h1>');
+  const server = createApp({ db, frontendDir: dir, allowedOrigins: ['https://radar.example'] });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(async () => {
+    await new Promise(resolve => server.close(resolve));
+    db.close(); rmSync(dir, { recursive: true, force: true });
+  });
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const get = path => fetch(base + path);
+  const health = await get('/api/health');
+  assert.equal(health.status, 200); assert.equal((await health.json()).publications, total);
+  assert.equal((await (await get('/api/catalog')).json()).documents.length, total);
+  const page = await (await get('/api/patents?category=roof&limit=3&offset=2')).json();
+  assert.equal(page.total, roofCount); assert.equal(page.items.length, 3);
+  assert.equal((await (await get('/api/patents/' + page.items[0].id)).json()).id, page.items[0].id);
+  const sections = await (await get('/api/categories')).json();
+  assert.equal(sections.items.length, 6); assert.equal(sections.items.reduce((n,x) => n + x.count, 0), total);
+  for (const path of ['/api/patents?limit=-1', '/api/patents?offset=x', '/api/patents?limit=101', '/api/patents?category=unknown']) assert.equal((await get(path)).status, 400);
+  assert.equal((await get('/api/patents/UNKNOWN')).status, 404);
+  assert.equal((await fetch(base + '/api/catalog', { method: 'POST', body: '{}' })).status, 405);
+  const allowed = await fetch(base + '/api/catalog', { headers: { Origin: 'https://radar.example' } });
+  assert.equal(allowed.headers.get('access-control-allow-origin'), 'https://radar.example');
+  const denied = await fetch(base + '/api/catalog', { headers: { Origin: 'https://other.example' } });
+  assert.equal(denied.headers.get('access-control-allow-origin'), null);
+  const head = await fetch(base + '/api/catalog', { method: 'HEAD' });
+  assert.equal(head.status, 200); assert.equal(await head.text(), '');
+  assert.equal((await get('/')).status, 200);
+  for (const path of ['/backend/data/catalog.json', '/.env', '/.git/config', '/%2e%2e%2fbackend/data/catalog.json']) assert.equal((await get(path)).status, 404);
+});

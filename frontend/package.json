@@ -1,0 +1,6 @@
+{
+  "name": "@radar/frontend",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node --env-file-if-exists=../.env ../scripts/build.mjs" }
+}
