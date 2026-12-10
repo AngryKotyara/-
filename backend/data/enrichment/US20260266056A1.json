@@ -136,7 +136,12 @@
         ]
       }
     ],
-    "missing": [],
+    "missing": [
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Попытка открыть /ru того же номера 2026-12-10 получила HTTP 503. Русский текст номера не подтверждён; verifiedRussianUrl не добавлен."
+      }
+    ],
     "fullText": {
       "url": "https://patents.google.com/patent/US20260266056A1/en",
       "language": "en",

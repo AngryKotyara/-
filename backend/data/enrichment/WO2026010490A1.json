@@ -12,8 +12,8 @@
     "sources": [
       {
         "id": "publication",
-        "title": "Google Patents — WO2026010490A1 (машинный перевод)",
-        "url": "https://patents.google.com/patent/WO2026010490A1/en",
+        "title": "Google Patents — WO2026010490A1, русский оригинальный текст",
+        "url": "https://patents.google.com/patent/WO2026010490A1/ru",
         "language": "ru",
         "sections": [
           "description",
@@ -138,7 +138,7 @@
     ],
     "missing": [],
     "fullText": {
-      "url": "https://patents.google.com/patent/WO2026010490A1/en",
+      "url": "https://patents.google.com/patent/WO2026010490A1/ru",
       "language": "ru",
       "note": "Прочитаны полные доступные описание и формула; русский оригинальный текст подтверждён на /ru того же WO2026010490A1. Русское изложение — не полный дословный перевод. Чертёж не измерялся.",
       "verifiedRussianUrl": "https://patents.google.com/patent/WO2026010490A1/ru"

@@ -14,6 +14,6 @@ function checkReferences(value) {
   else if (value && typeof value === 'object') Object.values(value).forEach(checkReferences);
 }
 checkReferences(views);
-for (const name of ['app.js', 'house.js', 'viewer.js']) execFileSync(process.execPath, ['--check', resolve(root, 'frontend/public', name)]);
+for (const name of ['app.js', 'house.js', 'viewer.js', 'dossier.js']) execFileSync(process.execPath, ['--check', resolve(root, 'frontend/public', name)]);
 if (!existsSync(resolve(root, 'frontend/public/assets/atlas/house.glb'))) throw new Error('Нет 3D-модели');
 console.log(`Проверено: ${catalog.documents.length} публикаций, чертежи, модель и JavaScript.`);

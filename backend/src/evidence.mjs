@@ -1,9 +1,12 @@
 const states = new Set(['full-text-reviewed', 'partial-text-reviewed', 'unavailable', 'identity-conflict']);
+import { readFileSync } from 'node:fs';
+const publications = new Set(JSON.parse(readFileSync(new URL('../data/publication-register.json', import.meta.url), 'utf8')).publications.map(p => p.id));
 const text = v => typeof v === 'string' && v.trim().length > 0;
 const https = v => { try { return new URL(v).protocol === 'https:'; } catch { return false; } };
 export function validateDossier(doc, required = false) {
   const d = doc.dossier;
   const fail = msg => { throw new Error(`${doc.id}: ${msg}`); };
+  if (!publications.has(doc.id)) fail('номер отсутствует в проверяемом реестре публикаций; требуется отдельная сверка первоисточника');
   if (!d) { if (required) fail('обязательно проверенное досье'); return; }
   if (!states.has(d.reviewStatus) || !/^\d{4}-\d{2}-\d{2}$/.test(d.reviewed || '')) fail('некорректный уровень или дата сверки');
   if (!Array.isArray(d.sources) || !Array.isArray(d.sections) || !Array.isArray(d.missing)) fail('нет структуры источников, разделов или границ проверки');

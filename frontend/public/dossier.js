@@ -19,10 +19,10 @@ function evidence(d, p) {
 export function renderDossier(patent) {
   const d = patent.dossier;
   if (!d) return '';
-  const facts = [['Название оригинала', d.originalTitle], ['Номер заявки', d.applicationNumber], ['Дата приоритета', date(d.priorityDate)], ['Изобретатели по источнику', d.inventors?.join('; ')]].filter(([,v]) => v);
+  const facts = [['Название в изученном источнике', d.originalTitle], ['Номер заявки', d.applicationNumber], ['Дата приоритета по источнику', date(d.priorityDate)], ['Дата подачи по источнику', date(d.bibliography?.filingDate)], ['Изобретатели по источнику', d.inventors?.join('; ')], ['Классификации в источнике', d.bibliography?.classificationCodes?.join('; ')]].filter(([,v]) => v);
   return `<div class="dossier-status"><strong>${escape(reviewLabels[d.reviewStatus] || 'Сверка не завершена')}</strong><span>Сверка ${date(d.reviewed)}</span>
-    <p>Подробное русское изложение по указанным фрагментам публикации. Полный оригинал доступен отдельно; изложение не является полным или заверенным переводом.</p></div>
-    <div class="detail-links">${link(d.fullText?.url || patent.source, 'Открыть первоисточник')}${link(d.fullText?.verifiedRussianUrl, 'Русский текст · машинный перевод')}</div>
+    <p>Русское изложение только по указанным фрагментам публикации. Объём доступного текста приведён ниже; изложение не является полным или заверенным переводом.</p></div>
+    <div class="detail-links">${link(d.fullText?.url || patent.source, 'Открыть доступный источник')}${link(d.fullText?.verifiedRussianUrl, 'Русский текст · машинный перевод')}</div>
     ${d.fullText?.note ? `<p class="caption">${escape(d.fullText.note)}</p>` : ''}
     ${d.sections.length ? `<nav class="dossier-nav" aria-label="Разделы досье">${d.sections.map(s => `<button type="button" data-dossier-jump="dossier-${escape(s.key)}">${escape(s.title)}</button>`).join('')}<button type="button" data-dossier-jump="dossier-sources">Источники и сверка</button></nav>` : ''}
     ${d.sections.map(s => `<section class="dossier-section" id="dossier-${escape(s.key)}" aria-labelledby="dossier-${escape(s.key)}-title"><h3 id="dossier-${escape(s.key)}-title">${escape(s.title)}</h3>${s.paragraphs.map(p => `<div class="evidence-paragraph"><p>${escape(p.text)}</p>${evidence(d,p)}</div>`).join('')}</section>`).join('')}

@@ -72,6 +72,9 @@ export function openCatalog(path = process.env.DATABASE_PATH || resolve(root, 'b
 // An import merges records. It never deletes publications omitted from the input.
 export function importCatalog(db, catalog) {
   validateCatalog(catalog);
+  const requireEvidence = Boolean(catalog.evidenceRequired)
+    || db.prepare("SELECT value FROM metadata WHERE key = 'evidence_required'").get()?.value === '1';
+  for (const doc of catalog.documents) validateDossier(doc, requireEvidence);
   const insert = db.prepare(`INSERT INTO patents (id, category, country, type, date, family, search_text, document)
     VALUES (?, ?, ?, ?, ?, ?, ?, ?)
     ON CONFLICT(id) DO UPDATE SET category=excluded.category, country=excluded.country,
@@ -84,12 +87,14 @@ export function importCatalog(db, catalog) {
     }
     db.prepare(`INSERT INTO metadata (key, value) VALUES ('updated', ?)
       ON CONFLICT(key) DO UPDATE SET value = max(value, excluded.value)`).run(catalog.updated);
+    if (requireEvidence) db.prepare("INSERT INTO metadata (key,value) VALUES ('evidence_required','1') ON CONFLICT(key) DO UPDATE SET value='1'").run();
     db.exec('COMMIT');
   } catch (error) { db.exec('ROLLBACK'); throw error; }
   return catalog.documents.length;
 }
 export function getCatalog(db) {
   return {
+    evidenceRequired: db.prepare("SELECT value FROM metadata WHERE key = 'evidence_required'").get()?.value === '1',
     updated: db.prepare("SELECT value FROM metadata WHERE key = 'updated'").get()?.value || '',
     documents: db.prepare('SELECT document FROM patents ORDER BY date DESC, id').all().map(x => JSON.parse(x.document)),
   };

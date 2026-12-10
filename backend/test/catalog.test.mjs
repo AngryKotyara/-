@@ -46,11 +46,12 @@ test('ошибочный импорт откатывается целиком', 
   const db = openCatalog(':memory:'); t.after(() => db.close());
   const seed = readCatalog(seedPath);
   const [one, two] = seed.documents.filter(x => x.family).slice(0, 2);
-  const changed = { ...two, title: 'Не должно сохраниться' };
-  const conflicting = { ...one, id: 'US999999999B2' };
+  const original = seed.documents.find(x => x.id !== one.id && x.id !== two.id);
+  const changed = { ...original, title: 'Не должно сохраниться' };
+  const conflicting = { ...one, family: two.family };
   assert.throws(() => importCatalog(db, { updated: seed.updated, documents: [changed, conflicting] }));
-  assert.equal(getPatent(db, two.id).title, two.title);
-  assert.equal(getPatent(db, conflicting.id), null);
+  assert.equal(getPatent(db, original.id).title, original.title);
+  assert.equal(getPatent(db, one.id).family, one.family);
   assert.throws(() => importCatalog(db, { updated: seed.updated, documents: [{ ...one, source: 'javascript:alert(1)' }] }));
   assert.equal(getCatalog(db).documents.length, readCatalog(seedPath).documents.length);
 });
