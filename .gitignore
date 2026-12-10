@@ -8,3 +8,5 @@ dist/
 *.tar.gz
 *.zip
 .DS_Store
+
+.work/

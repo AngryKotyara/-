@@ -2,6 +2,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateDossier, dossierSearchText } from './evidence.mjs';
 
 export const root = fileURLToPath(new URL('../../', import.meta.url));
 export const seedPath = resolve(root, 'backend/data/catalog.json');
@@ -18,7 +19,7 @@ export const normalize = value => String(value).toLowerCase().replaceAll('ё', '
 const plainNumber = value => normalize(value).replace(/[^a-z0-9]/g, '');
 const searchText = doc => normalize([
   doc.id, doc.title, doc.summary, doc.purpose, doc.how, doc.parts,
-  doc.use, doc.ipc, doc.country, doc.owner,
+  doc.use, doc.ipc, doc.country, doc.owner, dossierSearchText(doc),
 ].flat().join(' '));
 function validDate(value) {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
@@ -50,6 +51,7 @@ export function validateCatalog(catalog) {
       if (typeof doc.family !== 'string' || !/^\d+$/.test(doc.family) || families.has(doc.family)) throw new Error(`${doc.id}: неверное или повторное семейство`);
       families.add(doc.family);
     }
+    validateDossier(doc, Boolean(catalog.evidenceRequired));
   }
   return catalog;
 }

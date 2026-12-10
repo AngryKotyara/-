@@ -218,3 +218,29 @@ dialog::backdrop { background: #080d11c7; backdrop-filter: blur(5px); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.review-label { color: #b5c7cd; font-size: .875rem; line-height: 1.4; }
+.dossier-status { display: flex; flex-wrap: wrap; gap: .3rem 1rem; padding: 1rem; margin-top: 1.3rem; background: #101a20; border: 1px solid #50646b; border-radius: 9px; }
+.dossier-status strong { color: #ead1aa; font-size: 1rem; }
+.dossier-status > span { color: var(--muted); font-size: .875rem; }
+#detail .dossier-status p { font-size: .9rem; margin-top: .4rem; }
+.dossier-nav { display: flex; flex-wrap: wrap; gap: .4rem; padding-block: 1.3rem .6rem; border-bottom: 1px solid var(--line); }
+.dossier-nav button { border: 1px solid #4c606b; border-radius: 6px; padding: .5rem .65rem; font-size: .875rem; color: #d1dbe0; text-align: left; }
+.dossier-nav button:hover { background: #283840; border-color: var(--accent); }
+.dossier-section { padding-block: .6rem 1rem; border-bottom: 1px solid var(--line); scroll-margin-block: 4rem; }
+#detail .dossier-section h3 { margin-bottom: .8rem; font-size: 1.17rem; }
+.evidence-paragraph { margin-block: .8rem 1.15rem; }
+.evidence-ref { display: inline-block; margin-top: .35rem; color: #bcd6e1; font-size: .875rem; line-height: 1.55; text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.evidence-ref:hover { color: var(--accent); }
+.knowledge-gaps { margin-block: 1.3rem; padding: .4rem 1rem 1.1rem; border: 1px solid #7e6a50; border-radius: 8px; background: #29261f; }
+.knowledge-gaps dl > div { margin-top: .9rem; }
+.knowledge-gaps dt { font-weight: 700; color: #ecd4af; }
+.knowledge-gaps dd { margin-top: .25rem; color: #c9d2d7; }
+.dossier-source-list { padding-left: 1.3rem; }
+.dossier-source-list li { margin-block: .85rem; }
+.dossier-source-list a { color: #bcd6e1; text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.corrections { padding: .9rem 1rem; margin-top: 1.2rem; border: 1px solid var(--line); border-radius: 8px; }
+.corrections summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+.correction-item { padding-block: 1rem; }
+.correction-item + .correction-item { border-top: 1px solid var(--line); }
+.correction-item p + p { margin-top: .5rem; }

@@ -1,4 +1,5 @@
 import { initAtlas } from "./house.js";
+import { renderDossier, reviewLabels, dossierSearchText } from "./dossier.js";
 
 const sections = [
   { id: "foundation", name: "Фундамент", pin: "Фундамент", icon: "foundation" },
@@ -125,6 +126,7 @@ function matchesQuery(patent, term) {
   const text = normalize([
     patent.id, patent.title, patent.summary, patent.purpose, patent.how, patent.parts,
     patent.ipc, patent.country, patent.owner, ...(Array.isArray(patent.use) ? patent.use : [patent.use]),
+    dossierSearchText(patent),
   ].join(" "));
   return term.split(/\s+/).every(word => text.includes(word));
 }
@@ -144,6 +146,7 @@ function patentCard(patent) {
     </div>
     <div class="card-body">
       <span class="tag">${escapeHTML(patent.country)} · ${escapeHTML(patent.type)}</span>
+      ${patent.dossier ? `<span class="review-label">${escapeHTML(reviewLabels[patent.dossier.reviewStatus])}</span>` : ""}
       <h3><button class="card-open" type="button" data-open="${escapeHTML(patent.id)}">${escapeHTML(patent.title)}</button></h3>
       <p>${escapeHTML(patent.summary)}</p>
       <div class="card-meta">
@@ -243,13 +246,19 @@ function openPatent(id) {
     </div>
     ${image ? `<figure class="patent-art"><img src="${image}" alt="Оригинальный патентный чертёж ${escapeHTML(patent.id)}"></figure>
       <p class="caption">Чертёж из публикации · обозначения оригинала</p>` : ""}
-    <h3>Назначение</h3><p>${escapeHTML(patent.purpose)}</p>
+    ${patent.dossier ? renderDossier(patent) : `<h3>Назначение</h3><p>${escapeHTML(patent.purpose)}</p>
     <h3>Принцип действия</h3><p>${escapeHTML(patent.how)}</p>
     <h3>Состав</h3><p>${escapeHTML(patent.parts)}</p>
-    <h3>Применение по описанию</h3>${use}
+    <h3>Применение по описанию</h3>${use}`}
     <h3>Сведения о статусе</h3><p>${escapeHTML(patent.status)}</p>
     <p class="caption">Русское изложение по патентной публикации. При проектировании сверяйте узлы с исходными чертежами и расчётом для объекта.</p>
   `);
+  detail.querySelectorAll("[data-dossier-jump]").forEach(button => button.addEventListener("click", () => {
+    const target = get(button.dataset.dossierJump);
+    target?.scrollIntoView({ behavior: "auto", block: "start" });
+    const heading = target?.querySelector("h3");
+    if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+  }));
 }
 
 function openSources() {
