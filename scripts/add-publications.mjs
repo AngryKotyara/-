@@ -20,6 +20,16 @@ const register = JSON.parse(registerText);
 const names = { foundation: 'Основания и фундаменты', frame: 'Каркас и перекрытия', walls: 'Стены и фасады', roof: 'Кровля', windows: 'Окна и остекление', systems: 'Инженерные системы' };
 const status = 'Вид и дата документа сверены с публикацией. Актуальное действие и делопроизводство проверяются по реестру соответствующего ведомства.';
 
+const languageNames = { de: 'немецком', fr: 'французском', zh: 'китайском', ko: 'корейском', ja: 'японском', pl: 'польском' };
+function fullTextNote(lang, machine) {
+  const base = lang.split(/[ /]/)[0];
+  if (base === 'ru') return 'Полный русскоязычный оригинал публикации. Изложение в карточке — сокращённое.';
+  if (base === 'en') return 'Полный англоязычный оригинал публикации. Русское изложение — не полный дословный перевод.';
+  const translated = /\/\s*en/.test(lang)
+    ? ` Английский текст Google Patents — ${machine ? 'машинный перевод' : 'перевод'} оригинала.` : '';
+  return `Полный оригинал публикации на ${languageNames[base] || base} языке. Русское изложение — не полный дословный перевод.${translated}`;
+}
+
 function expand(raw) {
   const d = raw.d;
   const page = d.page || (d.lang === 'ru' ? 'ru' : 'en');
@@ -40,10 +50,7 @@ function expand(raw) {
     sources,
     sections: d.sections.map(([key, title, paragraphs]) => ({ key, title, paragraphs: paragraphs.map(([text, locator]) => ({ text, sourceId: 'publication', locator })) })),
     missing: (d.missing || []).map(([topic, reason]) => ({ topic, reason })),
-    fullText: { url: source, language: d.lang || 'en', note: machine
-      ? 'Полный оригинал публикации. Русское изложение — не полный дословный перевод. Английский текст Google Patents — машинный перевод оригинала.'
-      : d.lang === 'ru' ? 'Полный русскоязычный оригинал публикации. Изложение в карточке — сокращённое.'
-      : 'Полный англоязычный оригинал публикации. Русское изложение — не полный дословный перевод.' },
+    fullText: { url: source, language: d.lang || 'en', note: d.fullTextNote || fullTextNote(d.lang || 'en', machine) },
   };
   return {
     id: raw.id, title: raw.title, category: raw.category, country: raw.country, date: raw.date, type: raw.type, owner: raw.owner,
