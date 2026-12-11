@@ -13,6 +13,10 @@
       "source": "https://patents.google.com/patent/CA3194728A1/en"
     },
     {
+      "id": "CN112814005A",
+      "source": "https://patents.google.com/patent/CN112814005A/en"
+    },
+    {
       "id": "CN222207623U",
       "source": "https://patents.google.com/patent/CN222207623U/en"
     },
@@ -57,12 +61,20 @@
       "source": "https://patents.google.com/patent/EP4249721B1/en"
     },
     {
+      "id": "EP4281623B1",
+      "source": "https://patents.google.com/patent/EP4281623B1/en"
+    },
+    {
       "id": "EP4298285A1",
       "source": "https://patents.google.com/patent/EP4298285A1/en"
     },
     {
       "id": "EP4339384B1",
       "source": "https://patents.google.com/patent/EP4339384B1/en"
+    },
+    {
+      "id": "EP4437203B1",
+      "source": "https://patents.google.com/patent/EP4437203B1/en"
     },
     {
       "id": "EP4481129B1",
@@ -129,8 +141,44 @@
       "source": "https://patents.google.com/patent/PL444973A1/en"
     },
     {
+      "id": "RU2634912C1",
+      "source": "https://patents.google.com/patent/RU2634912C1/ru"
+    },
+    {
+      "id": "RU2798999C1",
+      "source": "https://patents.google.com/patent/RU2798999C1/ru"
+    },
+    {
       "id": "RU2847708C1",
       "source": "https://patents.google.com/patent/RU2847708C1/ru"
+    },
+    {
+      "id": "US10767334B2",
+      "source": "https://patents.google.com/patent/US10767334B2/en"
+    },
+    {
+      "id": "US10934677B2",
+      "source": "https://patents.google.com/patent/US10934677B2/en"
+    },
+    {
+      "id": "US11047103B2",
+      "source": "https://patents.google.com/patent/US11047103B2/en"
+    },
+    {
+      "id": "US11193251B2",
+      "source": "https://patents.google.com/patent/US11193251B2/en"
+    },
+    {
+      "id": "US11926981B2",
+      "source": "https://patents.google.com/patent/US11926981B2/en"
+    },
+    {
+      "id": "US11926984B2",
+      "source": "https://patents.google.com/patent/US11926984B2/en"
+    },
+    {
+      "id": "US12139906B2",
+      "source": "https://patents.google.com/patent/US12139906B2/en"
     },
     {
       "id": "US12331510B2",
@@ -147,6 +195,10 @@
     {
       "id": "US12637823B2",
       "source": "https://patents.google.com/patent/US12637823B2/en"
+    },
+    {
+      "id": "US12662790B2",
+      "source": "https://patents.google.com/patent/US12662790B2/en"
     },
     {
       "id": "US12698610B2",
@@ -171,6 +223,10 @@
     {
       "id": "US20250146244A1",
       "source": "https://patents.google.com/patent/US20250146244A1/en"
+    },
+    {
+      "id": "US20250215655A1",
+      "source": "https://patents.google.com/patent/US20250215655A1/en"
     },
     {
       "id": "US20250297442A1",
@@ -231,6 +287,10 @@
     {
       "id": "WO2026010490A1",
       "source": "https://patents.google.com/patent/WO2026010490A1/en"
+    },
+    {
+      "id": "WO2026110170A1",
+      "source": "https://patents.google.com/patent/WO2026110170A1/en"
     },
     {
       "id": "WO2026124987A1",
