@@ -1,0 +1,152 @@
+{
+  "id": "US12413176B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Integrated photovoltaic roofing shingles, methods, systems, and kits thereof",
+    "applicationNumber": "US18/758,675",
+    "priorityDate": "2020-01-22",
+    "inventors": [
+      "Nathan Peterson",
+      "Richard Perkins",
+      "Alex Sharenko",
+      "Gabriela Bunea"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12413176B2 — Integrated photovoltaic roofing shingles, methods, systems, and kits thereof",
+        "url": "https://patents.google.com/patent/US12413176B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract",
+          "drawing-captions"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Традиционные кровельные солнечные системы требуют много труда, специальных инструментов и методов монтажа. Документ предлагает изделие, монтаж которого приближен к укладке обычной черепицы.",
+            "sourceId": "publication",
+            "locator": "BACKGROUND"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Конструкция",
+        "paragraphs": [
+          {
+            "text": "Черепица содержит PV-модуль (лицевой слой со стороны солнца и подложку) и кровельный слой, работающие как одно изделие; у черепицы есть верхняя и нижняя части, перекрывающиеся в зоне крепления. В варианте FIG. 3 подложки нет и её роль выполняет кровельный слой; в варианте FIG. 4 часть лицевого слоя заменена участком кровельного слоя.",
+            "sourceId": "publication",
+            "locator": "Definitions; FIG. 1–4"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "Лицевой слой или подложка — ТПО, ETFE, POE, EVA, акрил или стекло. Кровельный слой — полимерный (ТПО, ПВХ, ПЭНД, ПЭТ), асфальтовый (окисленный или модифицированный полимером битум) или комбинированный. Связующие: битум, модифицированный каучуком, акрил, полиуретан, силикон, составы на SBS, SBR, SEBS, SIS.",
+            "sourceId": "publication",
+            "locator": "Definitions; Detailed Description, bonding material"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Прочность связи черепицы с модулем — 5–60 Н/мм по ASTM D1876; масса — 0,5–5 фунтов на кв. фут (около 2,4–24 кг/м², пересчёт). Крепёж — от 1 до 5 штук на кв. фут; комплект — от 2 до 500 черепиц.",
+            "sourceId": "publication",
+            "locator": "Abstract; Summary; Detailed Description, fasteners, roofing kit"
+          }
+        ]
+      },
+      {
+        "key": "assembly",
+        "title": "Изготовление и монтаж",
+        "paragraphs": [
+          {
+            "text": "Модуль и черепицу соединяют связующим или ламинированием с заданной прочностью связи. На кровле черепицу крепят гвоздями, винтами или скобами через зону нахлёста либо клеем.",
+            "sourceId": "publication",
+            "locator": "Summary, methods; Detailed Description, installing"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Независимые пункты 1 и 10: система из нескольких солнечных черепиц на основании кровли; каждая — PV-модуль на кровельном слое с плоскими поверхностями, подложка модуля прилегает к кровельному слою, черепицы перекрываются. Всего 18 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 10"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1–4 — поперечные сечения вариантов черепицы; FIG. 5 — вид сверху с зоной крепления (поз. 507).",
+            "sourceId": "publication",
+            "locator": "Brief Description of the Drawings"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "В прочитанном тексте нет электрических характеристик (мощность, КПД, напряжение), типа солнечных элементов и режимов ламинирования.",
+            "sourceId": "publication",
+            "locator": "Description"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12413176B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2020-01-22",
+      "filingDate": "2024-06-28",
+      "publicationDate": "2025-09-09",
+      "classificationCodes": [
+        "H02S20/25",
+        "B32B37/14",
+        "B32B37/26",
+        "B32B2457/12"
+      ],
+      "source": "https://patents.google.com/patent/US12413176B2/en"
+    }
+  }
+}

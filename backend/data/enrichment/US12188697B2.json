@@ -1,0 +1,166 @@
+{
+  "id": "US12188697B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Heat pump adapter system",
+    "applicationNumber": "US17/777,020",
+    "priorityDate": "2019-11-15",
+    "inventors": [
+      "Xudong Zhao",
+      "Jing Li",
+      "Yi Fan",
+      "Ali Badiei",
+      "Min Yu",
+      "Steve Myers"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12188697B2 — Heat pump adapter system",
+        "url": "https://patents.google.com/patent/US12188697B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract",
+          "drawing-captions"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Большая часть энергии зданий уходит на отопление, около 30 % теплопотерь — на вентиляцию, а вытяжной воздух обычно выбрасывают вместе с теплом. Документ ставит задачу улучшить отопление зданий тепловыми насосами с утилизацией вытяжного воздуха.",
+            "sourceId": "publication",
+            "locator": "BACKGROUND"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Конструкция",
+        "paragraphs": [
+          {
+            "text": "Вытяжной воздух A1 (около 20 °C) идёт по первому каналу C1 через первый испаритель EVP1, затем во второй канал C2 со вторым испарителем EVP2. Наружный воздух A2 подаётся через смесительную камеру CM с перфорированным экраном PS; вентиляторы F1–F3 задают соотношение потоков. Адаптер имеет порт PRT для подключения к существующему тепловому насосу HP.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, FIG. 1A, FIG. 2B"
+          }
+        ]
+      },
+      {
+        "key": "operation",
+        "title": "Работа",
+        "paragraphs": [
+          {
+            "text": "При отоплении пар от компрессора конденсируется в COND, жидкость делится на два потока. Первый расширяется в TEV1, испаряется в EVP1 и отдаёт тепло через HX; второй переохлаждается в HX, расширяется в TEV2 и испаряется в EVP2. Пары возвращаются во входы компрессора высокого и низкого давления.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, heating mode refrigerant streams"
+          },
+          {
+            "text": "Воздух после EVP1 (около 10 °C) смешивается с наружным (около 1 °C), поэтому EVP2 работает при более тёплом воздухе и меньше обмерзает. Для оттаивания уменьшают подачу наружного воздуха и хладагента через EVP1. В режиме охлаждения клапаны RV1, RV2 и TV1–TV3 переключают контур: EVP1 становится переохладителем, EVP2 — конденсатором.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, mixing and frosting; ice removal; FIG. 3B"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Хладагенты",
+        "paragraphs": [
+          {
+            "text": "Примеры хладагентов: R-410A, R-22 и R-134A; для режима охлаждения указаны R-410A и R-134A.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, refrigerant examples"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Пример режима отопления: пар после компрессора 74,7 °C и 2,73 МПа, конденсат 45,0 °C; после TEV1 5,0 °C и 0,94 МПа, после TEV2 −12,8 °C и 0,52 МПа. Соотношение расходов первого и второго потоков 0,4:1–0,9:1; наружного воздуха 300–600 % от объёма вытяжного.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, heating mode; mass flow paragraphs"
+          },
+          {
+            "text": "По описанию COP может быть на 20–30 % выше, чем у обычного воздушного теплового насоса при типичных условиях; это заявление в описании, а не протокол испытаний. В режиме охлаждения соотношение потоков от 0,25:1 до 0,05:1.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, COP paragraph; cooling mode mass flow"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Пункт 1 — система теплового насоса с компрессором, теплообменником нагрузки, двумя расширительными клапанами, двумя теплообменниками хладагент–воздух и теплообменником хладагент–хладагент; при нагреве поток хладагента делится на два контура, оба воздушных теплообменника обдуваются одним потоком воздуха. Пункт 10 — способ отопления здания, пункт 12 — способ охлаждения. Всего 13 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 10, 12"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1A — схема в режиме отопления, FIG. 1B и 3C — диаграммы давление–энтальпия для R-410A; FIG. 2A — разрез системы, FIG. 2B — разрез адаптера; FIG. 3A–3B — режимы отопления и охлаждения.",
+            "sourceId": "publication",
+            "locator": "DESCRIPTION OF THE DRAWINGS"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Пункты формулы получены в изложении; результатов натурных испытаний в прочитанном тексте нет.",
+            "sourceId": "publication",
+            "locator": "Claims; DETAILED DESCRIPTION"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12188697B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2019-11-15",
+      "filingDate": "2020-11-16",
+      "publicationDate": "2025-01-07",
+      "classificationCodes": [
+        "F25B41/385",
+        "F25B2313/02742",
+        "F25B2341/0683",
+        "F25B2400/054",
+        "F25B2400/13",
+        "F25B2600/2513"
+      ],
+      "source": "https://patents.google.com/patent/US12188697B2/en"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "US12516490B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Multilayer membrane for construction",
+    "applicationNumber": "US17/417,594",
+    "priorityDate": "2019-01-18",
+    "inventors": [
+      "Nicola Busatta",
+      "Federico Cais",
+      "Katia Bortolin"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12516490B2 — Multilayer membrane for construction",
+        "url": "https://patents.google.com/patent/US12516490B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Известные мембраны с полиэтиленом и алюминиевой фольгой трудно перерабатывать, они дороги и жёстки для неровного основания и часто не защищают от метана, радона и ЛОС, проникающих через трещины бетона.",
+            "sourceId": "publication",
+            "locator": "Description, Background"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Структура",
+        "paragraphs": [
+          {
+            "text": "Первый слой — термопласт, непроницаемый для воды (ПЭ или полиолефиновая смесь), 0,5–2 мм. Второй слой 0,05–0,3 мм: ПЭ 0,020–0,145 мм, газобарьерный PA, PET или EVOH (плавление выше 135 °C), LDPE/LLDPE/HDPE 0,020–0,145 мм, EVOH 0,003–0,006 мм и PA или PET.",
+            "sourceId": "publication",
+            "locator": "Detailed description; claims 1, 6, 9–13"
+          },
+          {
+            "text": "Дренажный слой — рельефная мембрана HDPE с нетканым полипропиленом, 0,2–0,8 мм, выступы 1–5 мм (предпочтительно 3 мм). Вариант с антинапорным слоем: выступы 5–20 мм, 1200–24000 на м². Адгезионный слой 0,3–5,5 мм с клеем, гранулами, сеткой или нетканым полотном сцепляется с бетоном.",
+            "sourceId": "publication",
+            "locator": "Description, drainage layer, anti-pressure layer, adherence layer; FIG. 3–4, 7–10; claims 2–4, 17"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "ПЭ и полиолефины, полиамид, ПЭТ, EVOH, полипропилен для нетканого слоя; связующие слои — ПЭ, привитый малеиновым ангидридом, не более 5 % массы каждый (предпочтительно не более 1 %); по описанию пригодность к переработке не менее 99 %.",
+            "sourceId": "publication",
+            "locator": "Description, bonding layers; claim 10"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Газопроницаемость второго слоя для метана ниже 40 см³/(24 ч·м²·атм), для радона ниже 10 см³/(24 ч·м²·атм).",
+            "sourceId": "publication",
+            "locator": "Description, preferred embodiment; claim 7"
+          }
+        ]
+      },
+      {
+        "key": "assembly",
+        "title": "Изготовление и монтаж",
+        "paragraphs": [
+          {
+            "text": "Слои соединяют частичным сплавлением контактных поверхностей без клея; второй слой можно наносить на неостывший первый. Мембрану укладывают на дно и стенки котлована перед бетонированием (адгезионный слой сцепляется с бетоном) или обёртывают готовую конструкцию.",
+            "sourceId": "publication",
+            "locator": "Description, fixing by partial fusion; Use of the membrane; FIG. 10, FIG. 11"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Единственный независимый пункт 1 — многослойная мембрана с первым и вторым слоями, дренажным слоем с выступами 1–5 мм и многослойной структурой второго слоя с заданными температурами плавления. Пункты 2–17 зависимые.",
+            "sourceId": "publication",
+            "locator": "Claims 1–17"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1–2 — базовый вариант; FIG. 3, 8 — с дренажным слоем; FIG. 4, 9 — с антинапорным слоем; FIG. 5–6 — варианты второго слоя; FIG. 10 — укладка перед бетонированием; FIG. 11 — обёртка готовой конструкции.",
+            "sourceId": "publication",
+            "locator": "Brief description of drawings"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Методы измерения газопроницаемости, данные испытаний, срок службы и температуры монтажа в прочитанном тексте не приведены. Формула включает дренажный слой, который в описании не назван обязательным.",
+            "sourceId": "publication",
+            "locator": "Description; claim 1"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12516490B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2019-01-18",
+      "filingDate": "2020-01-15",
+      "publicationDate": "2026-01-06",
+      "classificationCodes": [
+        "E02D31/008",
+        "E02D31/02",
+        "E02D31/025",
+        "B32B27/08",
+        "B32B7/12"
+      ],
+      "source": "https://patents.google.com/patent/US12516490B2/en"
+    }
+  }
+}
