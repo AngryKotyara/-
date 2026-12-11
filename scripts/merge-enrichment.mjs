@@ -31,6 +31,6 @@ for (const doc of catalog.documents) {
   if (item.corrections?.length) doc.corrections = item.corrections;
 }
 catalog.evidenceRequired = true;
-catalog.updated = '2026-12-10';
+if (!catalog.updated || catalog.updated < '2026-12-10') catalog.updated = '2026-12-10';
 writeFileSync(path, JSON.stringify(catalog, null, 2) + '\n');
 console.log(`Объединены ${changes.size} досье. Новых публикаций не добавлено.`);
