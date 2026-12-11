@@ -1,0 +1,161 @@
+{
+  "id": "US12480665B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Heating/cooling walls and ceilings",
+    "applicationNumber": "US17/925,369",
+    "priorityDate": "2020-04-02",
+    "inventors": [
+      "Francois Higel"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12480665B2 — Heating/cooling walls and ceilings",
+        "url": "https://patents.google.com/patent/US12480665B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Трубные системы лучистого отопления, по описанию, теряют энергию, инерционны и сложны в регулировке. Цель — высокая энергоэффективность, комфорт и быстрый монтаж.",
+            "sourceId": "publication",
+            "locator": "Technical field; Prior art; Summary of the invention"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Конструкция",
+        "paragraphs": [
+          {
+            "text": "Панель из двух симметричных профилированных пластин; между ними — змеевиковый канал с входом E и выходом S, которые можно менять местами. Толщина пластины 2–5 мм, ширина канала 3–10 см, высота 2–4 мм; типичная панель около 1 × 0,45 м.",
+            "sourceId": "publication",
+            "locator": "Description of the embodiments; claims 1–3"
+          }
+        ]
+      },
+      {
+        "key": "operation",
+        "title": "Работа",
+        "paragraphs": [
+          {
+            "text": "Теплоноситель контактирует с пластинами почти по всей площади панели. Панели соединяют последовательно и подключают к газовому, жидкотопливному или электрическому котлу, тепловому насосу или солнечным коллекторам; для охлаждения — к реверсивному тепловому насосу или геотермальной воде.",
+            "sourceId": "publication",
+            "locator": "Summary of the invention; Description of the embodiments, подключение и источники тепла"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "Пластины стальные, предпочтительно из нержавеющей стали; по описанию это позволяет использовать любой теплоноситель и промывать систему обратным потоком без риска коррозии.",
+            "sourceId": "publication",
+            "locator": "Description of the embodiments; Summary of the invention"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Температура подачи теплоносителя 23–25 °C при температуре в помещении 19–21 °C. Рост эффективности около 30 % за счёт лазерной текстуры приведён как пример, без протокола испытаний.",
+            "sourceId": "publication",
+            "locator": "Description of the embodiments, работа системы, texturing"
+          }
+        ]
+      },
+      {
+        "key": "assembly",
+        "title": "Монтаж",
+        "paragraphs": [
+          {
+            "text": "Панели крепят по краям к рейкам на потолке или стене, закрывают гипсокартоном или натяжным потолком; между панелью и теплоотражающим изолятором оставляют воздушный зазор.",
+            "sourceId": "publication",
+            "locator": "Description of the embodiments, монтаж"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Независимые пункты: 1 — система с панелью из штампованных стальных пластин, сваренных лазером, со змеевиковым каналом и лазерной текстурой; 8 — потолок, 9 — стена, 10 — плита помещения с такой системой. Всего 15 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 8, 9, 10"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1 — панель с сечениями; FIG. 2 — текстура поверхности канала; FIG. 3, 5 — панели на рейках потолка; FIG. 4, 6 — панели на стене в шахматном порядке.",
+            "sourceId": "publication",
+            "locator": "Brief description of the drawings"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Параметры лазера, геометрия текстуры, марка стали, расход и давление теплоносителя в прочитанном тексте не указаны.",
+            "sourceId": "publication",
+            "locator": "Description of the embodiments"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12480665B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2020-04-02",
+      "filingDate": "2021-03-30",
+      "publicationDate": "2025-11-25",
+      "classificationCodes": [
+        "F24D3/12",
+        "F24D3/14",
+        "F24D3/127",
+        "F24D3/165",
+        "F28D1/035",
+        "F28F21/083"
+      ],
+      "source": "https://patents.google.com/patent/US12480665B2/en"
+    }
+  }
+}

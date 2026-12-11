@@ -1,0 +1,166 @@
+{
+  "id": "US12416156B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Colored roofing membrane with improved solar reflectance",
+    "applicationNumber": "US19/202,135",
+    "priorityDate": "2013-03-15",
+    "inventors": [
+      "Linlin Xing",
+      "Thomas John Taylor"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12416156B2 — Colored roofing membrane with improved solar reflectance",
+        "url": "https://patents.google.com/patent/US12416156B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract",
+          "drawing-captions"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Цветные ТПО-мембраны отражают солнце заметно хуже белых, и потеря растёт с тёмностью пигмента; «холодные» пигменты дают лишь небольшое улучшение. Для белых ТПО TSR обычно 0,70 и выше; отражение измеряют по ASTM C1549.",
+            "sourceId": "publication",
+            "locator": "Background Information"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Структура",
+        "paragraphs": [
+          {
+            "text": "Четыре слоя: верхний цветной с УФ-стабилизатором, белый слой ТПО, скрим, прилегающий к белому слою, и ТПО-сердцевина, прилегающая к скриму. Белый подслой может состоять из одного или нескольких слоёв; в одном варианте скрима нет.",
+            "sourceId": "publication",
+            "locator": "Claim 1; Summary; Detailed Description, FIG. 2–3"
+          }
+        ]
+      },
+      {
+        "key": "operation",
+        "title": "Работа",
+        "paragraphs": [
+          {
+            "text": "Белый подслой с высоким отражением усиливает отражение тонкого цветного слоя. По описанию меньший нагрев мембраны снижает деградацию полимера и термические деформации.",
+            "sourceId": "publication",
+            "locator": "Detailed Description, преимущества"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "Основа — ТПО, скрим — полиэфирный (для жёсткости упомянуты стеклосетки). Белый слой содержит диоксид титана, УФ-пакет и антипирен; тёмная сердцевина — сажу, диоксид титана, УФ-пакет и антипирен. Вместо белого подслоя, скрима или цветной сердцевины возможна прочная белая полипропиленовая плёнка, полученная раздувом.",
+            "sourceId": "publication",
+            "locator": "Summary; Detailed Description; Background Information"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Примеры",
+        "paragraphs": [
+          {
+            "text": "Пример 1 (Regal Red): цветной слой 10 мил (0,25 мм), белый подслой 13 мил (0,33 мм), тёмно-серая сердцевина 22 мил (0,56 мм, пересчёт). TSR 0,48 против 0,32; Delta E 1,6 против 3,6 после 8820 кДж/м².",
+            "sourceId": "publication",
+            "locator": "Example-1, таблица"
+          },
+          {
+            "text": "Пример 2 (Goldenrod), те же толщины: TSR 0,64 против 0,56; Delta E 0,7 против 4,1 после 6800 кДж/м².",
+            "sourceId": "publication",
+            "locator": "Example-2, таблица"
+          }
+        ]
+      },
+      {
+        "key": "assembly",
+        "title": "Изготовление",
+        "paragraphs": [
+          {
+            "text": "Описан способ: верхний цветной слой, под ним белый подслой и сердцевина, при желании полиэфирный скрим между ними; слои соединяются при повышенной температуре через ячейки скрима.",
+            "sourceId": "publication",
+            "locator": "Summary, способ изготовления; Background Information"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Независимые пункты 1 и 12 — четырёхслойный кровельный материал; в п. 1 верхний слой содержит УФ-стабилизатор, в п. 12 — термостабилизатор. Всего 22 пункта.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 12"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1 — традиционная трёхслойная мембрана; FIG. 2 — тонкий цветной слой 210, белый подслой 220, скрим 230, тёмная сердцевина 240; FIG. 3 — вариант со светлой сердцевиной 340.",
+            "sourceId": "publication",
+            "locator": "Brief Description of the Drawings"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Приоритет 2013 года: документ — продолжение старой заявки, опубликованный в 2025 году. Диапазоны толщин и концентраций диоксида титана и стабилизаторов, режимы ламинирования в прочитанном тексте не приведены; данные — только по двум цветам.",
+            "sourceId": "publication",
+            "locator": "Info; Detailed Description; Examples"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12416156B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2013-03-15",
+      "filingDate": "2025-05-08",
+      "publicationDate": "2025-09-16",
+      "classificationCodes": [
+        "E04D5/10",
+        "E04D5/06",
+        "Y02A30/254",
+        "Y02B80/00"
+      ],
+      "source": "https://patents.google.com/patent/US12416156B2/en"
+    }
+  }
+}
