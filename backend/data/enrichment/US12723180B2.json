@@ -1,0 +1,152 @@
+{
+  "id": "US12723180B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Self-adhering article",
+    "applicationNumber": "US18/426,592",
+    "priorityDate": "2023-02-09",
+    "inventors": [
+      "Svetlana Contrada",
+      "Paul Connolly",
+      "Kyle Immel"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12723180B2 — Self-adhering article",
+        "url": "https://patents.google.com/patent/US12723180B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract",
+          "drawing-captions"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Механическое крепление ветрозащиты скобами и гвоздями создаёт отверстия, ухудшающие работу барьера. Предложен самоклеящийся материал без механического крепежа.",
+            "sourceId": "publication",
+            "locator": "BACKGROUND"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Структура",
+        "paragraphs": [
+          {
+            "text": "Изделие: ветрозащитный барьер (нетканое полотно, соединённое с паропроницаемой водонепроницаемой плёнкой), клеевой слой и подложка; полотно лежит между плёнкой и клеем. Клей может быть прерывистым — отдельные зоны клея внутри сплошной зоны без клея — или сплошным; мелтблаун-выступы могут образовывать дренажные каналы.",
+            "sourceId": "publication",
+            "locator": "SUMMARY OF INVENTION; claim 1; FIG. 1–9"
+          }
+        ]
+      },
+      {
+        "key": "operation",
+        "title": "Монтаж",
+        "paragraphs": [
+          {
+            "text": "Подложку снимают и приклеивают мембрану к обшивке плёнкой наружу, соседние полосы — внахлёст. Адгезия клея к подложке меньше, чем к нетканому полотну, поэтому подложка отделяется чисто.",
+            "sourceId": "publication",
+            "locator": "FIG. 10; DETAILED DESCRIPTION, building assembly, release liner"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "Нетканое полотно — полиолефин (ПП, ПЭ или сополимеры), возможно двухкомпонентное волокно; плёнка — микропористая или монолитная из полиолефинов или термопластичных уретанов. Клей — термоплавкий, каучуковый, акриловый (в том числе чувствительный к давлению) или на растворителе.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, nonwoven fabric, VPLI film, adhesive composition"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Нетканое полотно 50–140 г/м²; плёнка 10–60 г/м², паропроницаемость 10–60 US perms по ASTM E96-A, гидростатическое давление от 500 см. Клей 0,5–5 г/м²; барьер 60–250 г/м²; дренаж 90–100 % по ASTM E2273; высота выступов 0,1–1,0 мм.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, parameter ranges; claims 1, 4, 9, 10"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Независимые пункты 1 и 13 — самоклеящееся изделие с нетканым полотном, плёнкой, прерывистым клеем и подложкой; п. 1 добавляет паропроницаемость 10–60 US perms, п. 13 — распределение зон клея по ширине. Всего 15 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 13"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1–2 — прерывистый и сплошной клеевой слой; FIG. 3–7, 12 — варианты рисунка клея; FIG. 8–9 — мелтблаун-выступы; FIG. 10–11 — собранная стена.",
+            "sourceId": "publication",
+            "locator": "BRIEF DESCRIPTION OF THE DRAWINGS"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Данных о сроке службы и атмосферостойкости в прочитанном тексте нет; таблица 2 (адгезия после низкотемпературной выдержки) на странице читается не полностью.",
+            "sourceId": "publication",
+            "locator": "EXAMPLES, Table 2"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12723180B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2023-02-09",
+      "filingDate": "2024-01-30",
+      "publicationDate": "2026-09-01",
+      "classificationCodes": [
+        "B32B7/12",
+        "C09J7/40",
+        "B32B5/022",
+        "B32B7/06",
+        "B32B27/32"
+      ],
+      "source": "https://patents.google.com/patent/US12723180B2/en"
+    }
+  }
+}

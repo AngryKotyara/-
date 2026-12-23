@@ -1,0 +1,136 @@
+{
+  "id": "JP7962968B2",
+  "dossier": {
+    "reviewed": "2026-12-23",
+    "reviewStatus": "partial-text-reviewed",
+    "originalTitle": "Building unit top surface waterproofing member and top surface waterproofing method",
+    "applicationNumber": "JP2022140571",
+    "priorityDate": "2021-09-17",
+    "inventors": [
+      "Yanagi Takahiro",
+      "Yamada Keisuke"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "JP7962968B2 — Building unit top surface waterproofing member and top surface waterproofing method",
+        "url": "https://eureka.patsnap.com/patent/JP7962968B2",
+        "language": "ja / en (машинный перевод)",
+        "sections": [
+          "description"
+        ],
+        "retrieved": "2026-12-23"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача и результат",
+        "paragraphs": [
+          {
+            "text": "Сплошные чехлы на весь модуль дороги, их тяжело надевать и снимать.",
+            "sourceId": "publication",
+            "locator": "Описание, задача и преимущества"
+          },
+          {
+            "text": "Заявлено авторами: легче надевать и снимать; меньше ткани и работы; чехол используют повторно.",
+            "sourceId": "publication",
+            "locator": "Описание, задача и преимущества"
+          }
+        ]
+      },
+      {
+        "key": "how",
+        "title": "Принцип работы",
+        "paragraphs": [
+          {
+            "text": "Чехол надевают на заводе. Кран цепляет модуль через открывающиеся окошки, на площадке чехол снимают перед установкой верхнего модуля и складывают для возврата.",
+            "sourceId": "publication",
+            "locator": "Описание, принцип работы"
+          }
+        ]
+      },
+      {
+        "key": "steps",
+        "title": "Порядок работ",
+        "paragraphs": [
+          {
+            "text": "1) Накрыть модуль на заводе перед отправкой; 2) Поднять модуль через открывающиеся окошки чехла; 3) На площадке слить дождевую воду; 4) Снять чехол, поставить верхний модуль, чехол сложить.",
+            "sourceId": "publication",
+            "locator": "Описание, порядок работ"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Состав и материалы",
+        "paragraphs": [
+          {
+            "text": "Полотно: полиэтиленовый гидроизоляционный ламинат; Ремни: полимерные; Клапаны: застёжка-липучка.",
+            "sourceId": "publication",
+            "locator": "Описание, материалы и состав"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Числовые параметры",
+        "paragraphs": [
+          {
+            "text": "Боковой клапан: не более половины высоты модуля; Проверка воды на чехле, пример: каждые 15 минут.",
+            "sourceId": "publication",
+            "locator": "Описание, числовые параметры"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "Фиг. 1–20; основная — фиг. 5.",
+            "sourceId": "publication",
+            "locator": "Описание, перечень фигур"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Способ сверки",
+        "reason": "Прочитано описание на Patsnap Eureka (машинный перевод). Формула на загруженной части страницы не видна и не проверялась."
+      },
+      {
+        "topic": "Источник",
+        "reason": "Текст прочитан на Patsnap Eureka, а не на странице патентного ведомства. Сверка с официальной публикацией не выполнялась."
+      },
+      {
+        "topic": "Оригинальное название",
+        "reason": "Название на языке оригинала на прочитанной странице не получено; указано название из машинного перевода."
+      },
+      {
+        "topic": "Формула",
+        "reason": "Формула не попала в прочитанную часть страницы."
+      },
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения чертежей не просматривались; иллюстрация в карточку не добавлена."
+      }
+    ],
+    "fullText": {
+      "url": "https://eureka.patsnap.com/patent/JP7962968B2",
+      "language": "ja",
+      "note": "Страница публикации на Patsnap Eureka. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2021-09-17",
+      "filingDate": "2022-09-05",
+      "publicationDate": "2026-12-08",
+      "classificationCodes": [
+        "E04G 21/28",
+        "E04B 1/348"
+      ],
+      "source": "https://eureka.patsnap.com/patent/JP7962968B2"
+    }
+  }
+}

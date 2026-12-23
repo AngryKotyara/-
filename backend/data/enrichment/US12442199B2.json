@@ -1,0 +1,153 @@
+{
+  "id": "US12442199B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Architectural flooring underlayment",
+    "applicationNumber": "US17/792,244",
+    "priorityDate": "2020-01-27",
+    "inventors": [
+      "Varun Mohan",
+      "Christophe Chaut",
+      "Kendall Bush",
+      "Greg Thompson",
+      "William Desmond Boring"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12442199B2 — Architectural flooring underlayment",
+        "url": "https://patents.google.com/patent/US12442199B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Существующие подложки (пены, стекловолокно, полимерные маты, жидкие клеи) трудоёмки в монтаже и могут увеличивать толщину пола; нужны тонкие решения против шума и вибрации, устойчивые к продавливанию мебелью.",
+            "sourceId": "publication",
+            "locator": "Background; Summary"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Структура",
+        "paragraphs": [
+          {
+            "text": "Порядок слоёв: лицевой слой, вертикально уложенный слой, сетка, подложка. Лицевой слой 45–65 г/м², подложка 8–22 г/м², сетка 15–35 г/м², вертикальный слой 100–200 г/м² (предпочтительно 115–125 г/м²); толщина готовой структуры до 5 мм, предпочтительно 1,5–3,5 мм.",
+            "sourceId": "publication",
+            "locator": "Summary; Detailed Description, facing layer, backing layer, mesh layer, finished structure; FIG. 1–2"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "Волокна — ПЭТ, полипропилен, полиэтилен и другие, 0,5–25 денье, длина 30–65 мм, переработанные — до 100 %. Лицевой слой — полипропиленовый SMS, подложка — ПЭТ-спанбонд, клей — EVA 4–16 г/м² для лицевого слоя и 1–10 г/м² для подложки.",
+            "sourceId": "publication",
+            "locator": "Detailed Description, fibrous layers, facing layer, backing layer"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Испытания",
+        "paragraphs": [
+          {
+            "text": "По FIG. 5A–5B вертикально уложенный материал на 2 единицы IIC лучше кардочесаного и на 4 единицы лучше пены при одинаковой толщине и массе. Методики: ASTM E492, ASTM E989, ASTM E3222, ISO 4918:2016 (испытание роликом, 25 000 циклов при 90 кг).",
+            "sourceId": "publication",
+            "locator": "FIG. 5A–5B; Detailed Description; Summary"
+          }
+        ]
+      },
+      {
+        "key": "assembly",
+        "title": "Изготовление",
+        "paragraphs": [
+          {
+            "text": "Слои соединяют ламинированием с нагревом: плавятся оболочки бикомпонентных волокон или активируется клей; клей проходит сквозь ячейки сетки и связывает подложку с вертикальным слоем.",
+            "sourceId": "publication",
+            "locator": "Detailed Description, bonding and lamination, mesh layer"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Пункт 1 — волокнистая структура: вертикальный слой 110–175 г/м², лицевой слой S, SM или SMS, подложка из ПЭТ-спанбонда 8–22 г/м², толщина не более 5 мм. Пункт 16 — вариант с ПЭТ-волокнами, SMS 50–60 г/м², подложкой 10–20 г/м² и сеткой 20–30 г/м². Всего 20 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 16, 18"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1–2 — варианты структуры; FIG. 3 — узел пола; FIG. 4 — точки испытаний; FIG. 5–8 — сравнительные данные; FIG. 9–10 — данные для деревянного и бетонного перекрытий.",
+            "sourceId": "publication",
+            "locator": "Brief Description of the Drawings"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Численные значения IIC и HIIC из таблиц 1–2 в прочитанном тексте не приведены; документ не подтверждает соответствие конкретного перекрытия нормам звукоизоляции.",
+            "sourceId": "publication",
+            "locator": "Tables 1–2; FIG. 9–10"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12442199B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2020-01-27",
+      "filingDate": "2021-01-27",
+      "publicationDate": "2025-10-14",
+      "classificationCodes": [
+        "E04F15/203",
+        "E04F15/182",
+        "E04F15/186",
+        "B32B5/26",
+        "B32B7/12"
+      ],
+      "source": "https://patents.google.com/patent/US12442199B2/en"
+    }
+  }
+}

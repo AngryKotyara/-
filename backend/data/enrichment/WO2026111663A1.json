@@ -1,0 +1,160 @@
+{
+  "id": "WO2026111663A1",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "An improved ballistic construction material and improvement in production and application thereof",
+    "applicationNumber": "PCT/TR2024/051404",
+    "priorityDate": "2024-11-25",
+    "inventors": [
+      "Nilüfer Erol Demet"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "WO2026111663A1 — An improved ballistic construction material and improvement in production and application thereof",
+        "url": "https://patents.google.com/patent/WO2026111663A1/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "Предотвратить разрушение конструкции при баллистическом воздействии и строить без клея и раствора; для этого кирпич покрывают полимочевиной.",
+            "sourceId": "publication",
+            "locator": "Description of the invention"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Конструкция",
+        "paragraphs": [
+          {
+            "text": "Кирпич 1 имеет соединительные отверстия 2, замковый выступ 2a и гнездо 2b, облегчающие пустоты 3, тыльную выемку 4 и передний выступ 5; пустоты снижают вес кирпича, тяжёлого из-за железного порошка.",
+            "sourceId": "publication",
+            "locator": "Explanation of Details in Drawings; Detailed Description; claims 3–4"
+          }
+        ]
+      },
+      {
+        "key": "operation",
+        "title": "Работа",
+        "paragraphs": [
+          {
+            "text": "По описанию полимочевина образует энергопоглощающий слой, рассеивающий удары и уменьшающий разлёт осколков; покрытие водонепроницаемо и с пенополиуретаном даёт теплоизоляцию.",
+            "sourceId": "publication",
+            "locator": "Detailed Description; Description of the invention"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Состав",
+        "paragraphs": [
+          {
+            "text": "Цемент 30–40 %, железный порошок 20–30 %, песок 40–50 %, рифлёный железный пруток — предпочтительно Ø 5 мм, отрезками 2–5 см, всего 76 см на кирпич.",
+            "sourceId": "publication",
+            "locator": "Detailed Description; claim 1"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Покрытие: 1–1,5 мм за слой, 4 мм рекомендовано для многослойной баллистической защиты, свыше 6 мм — для повышенной стойкости. Плотность смеси указана как 10,38 без единиц.",
+            "sourceId": "publication",
+            "locator": "Detailed Description; claim 2"
+          }
+        ]
+      },
+      {
+        "key": "assembly",
+        "title": "Изготовление и кладка",
+        "paragraphs": [
+          {
+            "text": "Цемент и железный порошок смешивают, добавляют песок и прутки, жидкую смесь заливают в формы и сушат. Кирпичи стыкуют передним выступом в выемку соседнего и замковым выступом в гнездо, без клея; полимочевину напыляют специальной машиной.",
+            "sourceId": "publication",
+            "locator": "Detailed Description; claims 2–3"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Пункт 1 — баллистический строительный материал из 30–40 % цемента, 20–30 % железного порошка, 40–50 % песка и рифлёного прутка; пункт 5 — способ изготовления кирпича со стадией нанесения полимочевины. Всего 5 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1, 5"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "Фиг. 1 — вид сверху, фиг. 2 — вид сбоку, фиг. 3 — перспектива кирпича, фиг. 4 — кирпичи в кладке; чертежи не в масштабе.",
+            "sourceId": "publication",
+            "locator": "Drawings, FIG. 1–4"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Результатов баллистических испытаний и стандарта защиты нет; прочность кладки, размеры пустот и единицы плотности не указаны; заявленное снижение энергозатрат на 30–40 % не подтверждено данными. В одном месте покрытие названо полиуретановым — это неоднозначность источника.",
+            "sourceId": "publication",
+            "locator": "Detailed Description; Description of the invention"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/WO2026111663A1/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2024-11-25",
+      "filingDate": "2024-11-25",
+      "publicationDate": "2026-05-28",
+      "classificationCodes": [
+        "E04B2/00",
+        "E04B2/02",
+        "E04B2/14",
+        "E04B2/16",
+        "E04B2/18"
+      ],
+      "source": "https://patents.google.com/patent/WO2026111663A1/en"
+    }
+  }
+}

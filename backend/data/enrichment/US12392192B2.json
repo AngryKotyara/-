@@ -1,0 +1,156 @@
+{
+  "id": "US12392192B2",
+  "dossier": {
+    "reviewed": "2026-12-11",
+    "reviewStatus": "full-text-reviewed",
+    "originalTitle": "Vacuum insulated glass unit with getter, and method of activating a getter in vacuum insulated glass unit",
+    "applicationNumber": "US17/524,937",
+    "priorityDate": "2019-06-25",
+    "inventors": [
+      "Søren Vejling Andersen",
+      "Thibault De Rycke",
+      "Simon Johnsen"
+    ],
+    "sources": [
+      {
+        "id": "publication",
+        "title": "US12392192B2 — Vacuum insulated glass unit with getter, and method of activating a getter in vacuum insulated glass unit",
+        "url": "https://patents.google.com/patent/US12392192B2/en",
+        "language": "en",
+        "sections": [
+          "description",
+          "claims",
+          "abstract",
+          "drawing-captions"
+        ],
+        "retrieved": "2026-12-11"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "title": "Задача",
+        "paragraphs": [
+          {
+            "text": "В вакуумном стеклопакете давление не выше 0,001 мбар; со временем стёкла выделяют газы, давление растёт и теплоизоляция ухудшается. Геттер поддерживает вакуум; традиционно его активируют индукционным нагревом при производстве.",
+            "sourceId": "publication",
+            "locator": "BACKGROUND"
+          }
+        ]
+      },
+      {
+        "key": "structure",
+        "title": "Конструкция",
+        "paragraphs": [
+          {
+            "text": "Стеклопакет содержит два стекла, боковой шов по краям, опорные стойки и хотя бы один геттер в полости. Геттер металлический (титан, алюминий, цирконий, хром, ванадий или их сплавы), обычно узкая полоска вдоль кромки; может фиксироваться стойкой или двухчастным элементом без клея и сверления стекла.",
+            "sourceId": "publication",
+            "locator": "BRIEF SUMMARY; Definitions; FIG. 1A–B, FIG. 2A–C, FIG. 8A–8E"
+          }
+        ]
+      },
+      {
+        "key": "operation",
+        "title": "Работа",
+        "paragraphs": [
+          {
+            "text": "Молекулы газа связываются с геттером химически или абсорбцией. Лазер направляют через второе стекло и сканируют растром; импульсы не длиннее 500 пс создают плазму в узкой зоне и увеличивают площадь поверхности. По описанию давление после активации может снизиться примерно в 100 раз.",
+            "sourceId": "publication",
+            "locator": "Definitions; BRIEF SUMMARY; FIG. 6A–6B, FIG. 7C"
+          }
+        ]
+      },
+      {
+        "key": "materials",
+        "title": "Материалы",
+        "paragraphs": [
+          {
+            "text": "Стёкла — натриево-известковые или алюмосиликатные толщиной 1–8 мм, закалённые термически, химически или плазменно. Боковой шов — стеклоприпой, в том числе бессвинцовый (менее 0,1 % свинца); опорные стойки — сталь или стеклоприпой, возможно с покрытием WS₂ или MoS₂. Перед применением геттер может прогреваться при 700–800 °C от около 20 мин до 6 ч.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, стёкла, side seal, spacers; Definitions"
+          }
+        ]
+      },
+      {
+        "key": "parameters",
+        "title": "Параметры",
+        "paragraphs": [
+          {
+            "text": "Шаг углублений структурированной поверхности — не более 25 мкм; импульс 500 пс и короче (предпочтительно 3 пс), длина волны 850–2500 нм, пятно 2–50 мкм, шаг сканирования 1–25 мкм. Толщина геттера не более 0,100 мм, ширина 0,5–10 мм, активированная площадь больше исходной не менее чем на 20 %.",
+            "sourceId": "publication",
+            "locator": "BRIEF SUMMARY; DETAILED DESCRIPTION, laser, getter"
+          },
+          {
+            "text": "Опорные стойки — с шагом 20–120 мм и высотой 0,05–0,7 мм; геттер — не ближе 5 мм к внутреннему краю шва.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION, spacers, getter position"
+          }
+        ]
+      },
+      {
+        "key": "claims",
+        "title": "Формула",
+        "paragraphs": [
+          {
+            "text": "Независимый пункт 1: вакуумный стеклопакет с двумя стёклами, боковым швом, опорными стойками и металлическим геттером в полости; структурированная лазерной абляцией часть геттера имеет углубления с шагом не более 25 мкм. Пункты 2–18 зависимые (п. 18 — окно с таким стеклопакетом). Всего 18 пунктов.",
+            "sourceId": "publication",
+            "locator": "Claims 1–18"
+          }
+        ]
+      },
+      {
+        "key": "drawings",
+        "title": "Чертежи",
+        "paragraphs": [
+          {
+            "text": "FIG. 1A–B — стеклопакет; FIG. 2A–C — стекло с геттером; FIG. 3–4 и 5A–E — поверхность и РЭМ-снимки геттера после абляции; FIG. 6–7 — лазер и растровое сканирование; FIG. 8A–E — фиксация геттера.",
+            "sourceId": "publication",
+            "locator": "BRIEF DESCRIPTION OF THE DRAWINGS"
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": "Границы раскрытия",
+        "paragraphs": [
+          {
+            "text": "Снижение давления «примерно в 100 раз» приведено в описании без протокола долговременных испытаний; ссылка на PDF на странице не найдена.",
+            "sourceId": "publication",
+            "locator": "DETAILED DESCRIPTION"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Чертежи",
+        "reason": "Изображения листов чертежей не просматривались; раздел «Чертежи» основан на подписях к фигурам в тексте. Иллюстрация в карточку не добавлена."
+      },
+      {
+        "topic": "Русская версия оригинала",
+        "reason": "Русский текст номера не проверялся; verifiedRussianUrl не добавлен."
+      },
+      {
+        "topic": "Хеш исходной страницы",
+        "reason": "Страница получена через инструмент чтения веб-страниц без доступа к исходному HTML; запись в source-evidence.json с хешем не создана."
+      }
+    ],
+    "fullText": {
+      "url": "https://patents.google.com/patent/US12392192B2/en",
+      "language": "en",
+      "note": "Полный текст публикации. Русское изложение — не полный дословный перевод."
+    },
+    "bibliography": {
+      "priorityDate": "2019-06-25",
+      "filingDate": "2021-11-12",
+      "publicationDate": "2025-08-19",
+      "classificationCodes": [
+        "E06B3/6612",
+        "E06B3/66304",
+        "E06B3/6775",
+        "E06B3/67326"
+      ],
+      "source": "https://patents.google.com/patent/US12392192B2/en"
+    }
+  }
+}
